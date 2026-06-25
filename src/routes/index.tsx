@@ -34,6 +34,11 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
+import anandImg from "@/assets/anand-classes.png.asset.json";
+import hrImg from "@/assets/hr-classes.png.asset.json";
+import yummyImg from "@/assets/yummy-cake.png.asset.json";
+import vivantaImg from "@/assets/le-vivanta.png.asset.json";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -565,30 +570,43 @@ type Project = {
 // EASY EXPANSION: add a new object here to publish a new project card.
 const projects: Project[] = [
   {
-    title: "Your Project Title",
-    category: "Business Website",
+    title: "Anand Classes",
+    category: "Educational Website",
     description:
-      "A short description of the project will go here. Replace this with the real story behind the build.",
-    features: ["Responsive layout", "Custom UI", "SEO setup"],
+      "India's most affordable & powerful learning platform for JEE, NEET & Board Exam aspirants — designed for clarity, speed and trust.",
+    features: ["Course catalog", "Student dashboard", "Responsive hero", "SEO ready"],
+    tech: ["React", "Tailwind", "JavaScript"],
+    image: anandImg.url,
+  },
+  {
+    title: "H.R. Classes",
+    category: "Educational Website",
+    description:
+      "A premium identity for a 40-year-old institute in Virar — concept-based learning, faculty highlights and an admission enquiry flow.",
+    features: ["Brand-led hero", "Programs & Results", "Gallery + Testimonials", "Enquiry CTA"],
+    tech: ["React", "Tailwind", "CSS"],
+    image: hrImg.url,
+  },
+  {
+    title: "Yummy Cake Shop",
+    category: "Restaurant / Bakery",
+    description:
+      "An indulgent dark-mode brand site for a Virar East cake shop — moody hero, glowing accents and a clear menu journey.",
+    features: ["Cinematic hero", "Menu & Gallery", "Reviews section", "Contact CTA"],
     tech: ["HTML", "CSS", "JavaScript"],
+    image: yummyImg.url,
   },
   {
-    title: "Your Project Title",
-    category: "Portfolio / Landing",
+    title: "Le Vivanta Hotel",
+    category: "Hospitality Website",
     description:
-      "A short description of the project will go here. Replace this with the real story behind the build.",
-    features: ["Smooth animations", "Glass UI", "Mobile-first"],
-    tech: ["React", "Tailwind"],
-  },
-  {
-    title: "Your Project Title",
-    category: "E-commerce",
-    description:
-      "A short description of the project will go here. Replace this with the real story behind the build.",
-    features: ["Product catalog", "Cart flow", "Payments"],
-    tech: ["React", "Node.js"],
+      "A luxury hotel booking experience for Le Vivanta in Virar East — premium rooms, fine dining and a frictionless booking CTA.",
+    features: ["Rooms & Restaurant", "Image gallery", "Booking flow", "Live chat widget"],
+    tech: ["React", "Tailwind", "JavaScript"],
+    image: vivantaImg.url,
   },
 ];
+
 
 function ProjectCard({ p }: { p: Project }) {
   return (
