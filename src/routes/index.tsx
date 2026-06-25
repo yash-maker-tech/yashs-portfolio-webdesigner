@@ -34,6 +34,11 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
+import anandImg from "@/assets/anand-classes.png.asset.json";
+import hrImg from "@/assets/hr-classes.png.asset.json";
+import yummyImg from "@/assets/yummy-cake.png.asset.json";
+import vivantaImg from "@/assets/le-vivanta.png.asset.json";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
