@@ -78,15 +78,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Yash Shinde" },
-      { name: "description", content: "Web designer & developer crafting premium UI/UX and high-class websites." },
+      { name: "description", content: "Web desinger
+web devloper
+best ui and ux
+high class websites" },
       { name: "author", content: "Yash Shinde" },
       { property: "og:title", content: "Yash Shinde" },
-      { property: "og:description", content: "Web designer & developer crafting premium UI/UX and high-class websites." },
+      { property: "og:description", content: "Web desinger
+web devloper
+best ui and ux
+high class websites" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "Yash Shinde" },
-      { name: "twitter:description", content: "Web designer & developer crafting premium UI/UX and high-class websites." },
+      { name: "twitter:description", content: "Web desinger
+web devloper
+best ui and ux
+high class websites" },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png" },
     ],
