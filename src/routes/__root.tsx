@@ -99,20 +99,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Web designer & developer crafting premium UI/UX and high-class websites.",
       },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png" },
-      { name: "description", content: "Web desinger
-web devloper
-best ui and ux
-high class websites" },
-      { property: "og:description", content: "Web desinger
-web devloper
-best ui and ux
-high class websites" },
-      { name: "twitter:description", content: "Web desinger
-web devloper
-best ui and ux
-high class websites" },
+      {
+        property: "og:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/cf959313-d01d-4d25-a964-2523b2ef3c55/id-preview-80951ea1--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782392856610.png",
+      },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
