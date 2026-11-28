@@ -605,6 +605,24 @@ const projects: Project[] = [
     tech: ["React", "Tailwind", "JavaScript"],
     image: vivantaImg.url,
   },
+  {
+    title: "Swastha Setu",
+    category: "Healthcare Startup",
+    description:
+      "A prototype for a healthcare startup — Swastha Setu bridges the gap between patients and care providers with a modern, accessible digital platform.",
+    features: ["Startup prototype", "Patient-first design", "Accessible UI", "Modern interface"],
+    tech: ["Prototype", "UI/UX"],
+    url: "https://github.com/yash-maker-tech/Swastha-setu",
+  },
+  {
+    title: "PortSync",
+    category: "Enterprise Platform",
+    description:
+      "Smart Digital Twin & Intelligent Resource Platform for a GOES port — uniting vessel & berth management, 7-signal resource allocation, fleet tracking, warehouse dispatch, an interactive SVG Digital Twin and a What-If Disruption Simulation Engine.",
+    features: ["Interactive Digital Twin", "Smart Resource Allocation", "Fleet & Container Tracking", "What-If Simulation Engine"],
+    tech: ["React", "TypeScript", "Vite", "Tailwind", "Zustand"],
+    url: "https://github.com/yash-maker-tech/Port-sync",
+  },
 ];
 
 
@@ -672,9 +690,15 @@ function ProjectCard({ p }: { p: Project }) {
 
         <a
           href={p.url ?? "#"}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[color:var(--forest)] hover:text-[color:var(--emerald)] transition"
         >
-          Visit Project <ArrowRight className="h-4 w-4" />
+          {p.url?.includes("github.com") ? (
+            <><Github className="h-4 w-4" /> View on GitHub</>
+          ) : (
+            <>Visit Project <ArrowRight className="h-4 w-4" /></>
+          )}
         </a>
       </div>
     </article>

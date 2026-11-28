@@ -22,6 +22,16 @@ const projects = [
     description: "Hotel booking website with room showcase and reservation flow.",
     url: "https://levivanta.example.com",
   },
+  {
+    name: "Swastha Setu",
+    description: "A prototype for a healthcare startup — bridging patients and care providers with a modern, accessible digital platform.",
+    url: "https://github.com/yash-maker-tech/Swastha-setu",
+  },
+  {
+    name: "PortSync",
+    description: "Smart Digital Twin & Intelligent Resource Platform for a GOES port — vessel & berth management, 7-signal resource allocation, fleet tracking, SVG Digital Twin and What-If Disruption Simulation Engine.",
+    url: "https://github.com/yash-maker-tech/Port-sync",
+  },
 ];
 
 export default defineTool({
