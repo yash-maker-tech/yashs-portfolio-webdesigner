@@ -28,8 +28,6 @@ import {
   CheckCircle2,
   Send,
   Github,
-  Linkedin,
-  Twitter,
   Plus,
   Image as ImageIcon,
 } from "lucide-react";
@@ -612,6 +610,7 @@ const projects: Project[] = [
       "A prototype for a healthcare startup — Swastha Setu bridges the gap between patients and care providers with a modern, accessible digital platform.",
     features: ["Startup prototype", "Patient-first design", "Accessible UI", "Modern interface"],
     tech: ["Prototype", "UI/UX"],
+    image: "/swasthsetu.png",
     url: "https://github.com/yash-maker-tech/Swastha-setu",
   },
   {
@@ -813,8 +812,9 @@ function Contact() {
     if (!name || !email || !message) return;
     const subject = encodeURIComponent(`New inquiry from ${name}`);
     const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-    window.location.href = `mailto:yash2122008@gmail.com?subject=${subject}&body=${body}`;
+    window.open(`mailto:yash2122008@gmail.com?subject=${subject}&body=${body}`, "_self");
     setSent(true);
+    (e.target as HTMLFormElement).reset();
   };
 
   return (
@@ -959,16 +959,24 @@ function Footer() {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          {[Github, Linkedin, Twitter].map((Icon, i) => (
-            <a
-              key={i}
-              href="#"
-              aria-label="social"
-              className="grid h-10 w-10 place-items-center rounded-full glass hover:bg-white/80 transition"
-            >
-              <Icon className="h-4 w-4 text-[color:var(--forest)]" />
-            </a>
-          ))}
+          <a
+            href="https://github.com/yash-maker-tech"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            className="grid h-10 w-10 place-items-center rounded-full glass hover:bg-white/80 transition"
+          >
+            <Github className="h-4 w-4 text-[color:var(--forest)]" />
+          </a>
+          <a
+            href="https://wa.me/919987027567"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            className="grid h-10 w-10 place-items-center rounded-full glass hover:bg-white/80 transition"
+          >
+            <MessageCircle className="h-4 w-4 text-[color:var(--forest)]" />
+          </a>
         </div>
         <div className="text-xs text-muted-foreground">
           © {new Date().getFullYear()} Yash Shinde. Crafted with care.
