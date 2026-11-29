@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -112,8 +113,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "A premium personal portfolio website for Yash Shinde, a Website Designer & Developer." },
       { property: "og:description", content: "A premium personal portfolio website for Yash Shinde, a Website Designer & Developer." },
       { name: "twitter:description", content: "A premium personal portfolio website for Yash Shinde, a Website Designer & Developer." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ab9e520d-9531-47a9-80df-9b4a5e37e70b/id-preview-9e2074db--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782451125081.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ab9e520d-9531-47a9-80df-9b4a5e37e70b/id-preview-9e2074db--eb09f1ae-1716-4afb-9b52-5a2b04bdc248.lovable.app-1782451125081.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

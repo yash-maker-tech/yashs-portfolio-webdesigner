@@ -36,6 +36,7 @@ import anandImg from "@/assets/anand-classes.png.asset.json";
 import hrImg from "@/assets/hr-classes.png.asset.json";
 import yummyImg from "@/assets/yummy-cake.png.asset.json";
 import vivantaImg from "@/assets/le-vivanta.png.asset.json";
+import portSyncImg from "@/assets/portsync-dashboard.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -620,6 +621,7 @@ const projects: Project[] = [
       "Smart Digital Twin & Intelligent Resource Platform for a GOES port — uniting vessel & berth management, 7-signal resource allocation, fleet tracking, warehouse dispatch, an interactive SVG Digital Twin and a What-If Disruption Simulation Engine.",
     features: ["Interactive Digital Twin", "Smart Resource Allocation", "Fleet & Container Tracking", "What-If Simulation Engine"],
     tech: ["React", "TypeScript", "Vite", "Tailwind", "Zustand"],
+    image: portSyncImg.url,
     url: "https://github.com/yash-maker-tech/Port-sync",
   },
 ];
@@ -634,7 +636,11 @@ function ProjectCard({ p }: { p: Project }) {
           <img
             src={p.image}
             alt={p.title}
-            className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-700"
+            className={`h-full w-full transition-transform duration-700 ${
+              p.title === "PortSync"
+                ? "object-contain bg-background"
+                : "object-cover group-hover:scale-105"
+            }`}
           />
         ) : (
           <div className="absolute inset-0 grid place-items-center">
